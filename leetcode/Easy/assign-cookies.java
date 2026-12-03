@@ -4,29 +4,21 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/assign-cookies/
-// Solved on: 2026-11-01T06:26:23.231Z
-
+// Solved on: 2026-12-03T03:38:37.100Z
 
 import java.util.*;
-
 class Solution {
     public int findContentChildren(int[] g, int[] s) {
         Arrays.sort(g);
         Arrays.sort(s);
-
-        int i = 0; // Child pointer
-        int j = 0; // Cookie pointer
-
+        int i= 0;
+        int j= 0;
         while (i < g.length && j < s.length) {
             if (s[j] >= g[i]) {
-                // Cookie satisfies this child
                 i++;
             }
-
-            // Move to the next cookie
             j++;
         }
-
         return i;
     }
 }
