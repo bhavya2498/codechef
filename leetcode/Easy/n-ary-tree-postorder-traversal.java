@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/n-ary-tree-postorder-traversal/
-// Solved on: 2026-12-07T19:16:18.549Z
+// Solved on: 2026-12-07T19:16:46.101Z
 
 
 class Solution {
