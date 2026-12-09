@@ -1,0 +1,8 @@
+// Problem: DECMEX2
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START268B/problems/DECMEX2
+// Solved on: 2026-12-09T16:09:19.553Z
+
+# cook your dish here
