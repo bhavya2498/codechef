@@ -3,12 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START268B/problems/MAXIMAOP
-// Solved on: 2026-12-09T15:23:14.953Z
+// Solved on: 2026-12-09T15:25:09.453Z
 
-2
-4 5
-2 6 3 5
-1 2 3 4 7
-3 4
-4 4 4
-1 2 3 4
+// source not captured automatically - open the solution page and copy it manually
