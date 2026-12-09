@@ -3,12 +3,6 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START268B/problems/MARBLECOLL
-// Solved on: 2026-12-09T15:16:42.973Z
+// Solved on: 2026-12-09T15:18:03.687Z
 
-3
-3
-4 1 5
-2
-3 5
-4
-2 3 10 5
+// source not captured automatically - open the solution page and copy it manually
