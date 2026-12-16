@@ -3,6 +3,6 @@
 // Language: ​​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269B/problems/BADGEMAX
-// Solved on: 2026-12-16T16:28:39.216Z
+// Solved on: 2026-12-16T16:29:10.751Z
 
 # cook your dish here
